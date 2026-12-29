@@ -23,6 +23,8 @@ Email: jiansonglei@nudt.edu.cn
 News
 ========
 
+* Three papers on KV cache compression, LLM backdoor defense, and image generation have published by ICLR 2027.
+* One paper on VLM jailbreak defense has published by ACL 2027.
 * One paper on jailbreak defense has published by ACL 2026.
 * Three papers on speculative decoding, backdoor and log anomaly detection have published by ICASSP 2026.
 * One paper on jailbreak has published by EMNLP 2025.
